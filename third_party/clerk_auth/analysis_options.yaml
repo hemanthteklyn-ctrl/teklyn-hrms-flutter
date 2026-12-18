@@ -1,0 +1,5 @@
+# Keep the published SDK's style independent of Flutter app lints.
+# Its generated JSON serializers are shipped by the upstream package.
+analyzer:
+  exclude:
+    - "lib/**/*.g.dart"

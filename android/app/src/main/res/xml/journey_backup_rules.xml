@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <exclude domain="file" path="teklyn_journey/" />
+    <exclude domain="sharedpref" path="teklyn_journey.xml" />
+    <exclude domain="sharedpref" path="FlutterSecureKeyStorage:teklyn_journey.xml" />
+    <exclude domain="sharedpref" path="FlutterSecureStorageConfiguration:teklyn_journey.xml" />
+</full-backup-content>

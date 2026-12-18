@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="file" path="teklyn_journey/" />
+        <exclude domain="sharedpref" path="teklyn_journey.xml" />
+        <exclude domain="sharedpref" path="FlutterSecureKeyStorage:teklyn_journey.xml" />
+        <exclude domain="sharedpref" path="FlutterSecureStorageConfiguration:teklyn_journey.xml" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="file" path="teklyn_journey/" />
+        <exclude domain="sharedpref" path="teklyn_journey.xml" />
+        <exclude domain="sharedpref" path="FlutterSecureKeyStorage:teklyn_journey.xml" />
+        <exclude domain="sharedpref" path="FlutterSecureStorageConfiguration:teklyn_journey.xml" />
+    </device-transfer>
+</data-extraction-rules>
